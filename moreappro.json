@@ -1,0 +1,19 @@
+{
+  "MoreApps": [
+    {
+      "title": "Baby Bus",
+      "gambar": "https://play-lh.googleusercontent.com/V9oQ42JfOueFIhxg9kCIKFUV51TdCFiCJ-m_v91Pg4HDyAmrwCPvjiBMLcXKfAiVgi02RJqi6_lsiRYQ7NqD-A=s48-rw",
+      "link": "https://play.google.com/store/apps/details?id=com.babybus.overseas.superjojo"
+    },
+    {
+      "title": "Duolingo",
+      "gambar": "https://play-lh.googleusercontent.com/pqFmHbv3xch90DSVOb5yPXiTSzhRUNeKwayFQog3ljIBfvDGyUBAJv7wX1ympc5mE__G6Mult5pd4siYXsp4Bg=w240-h480-rw",
+      "link": "https://play.google.com/store/apps/details?id=com.duolingo"
+    },
+    {
+      "title": "Main CraftsMan",
+      "gambar": "https://play-lh.googleusercontent.com/pcsb/AEecphbDiIFQfkGDyaLBpiIJkjB9XGW87-lpYAfM4eWPiLsestLN2PNU-Sw8snxuY2gMwpb35EQvG6QuT_USdO6jb_6Jqg0W6xw=w240-h480-rw",
+      "link": "https://play.google.com/store/apps/details?id=com.bangkongdev.dinocraft.blockworld"
+    }
+  ]
+}
